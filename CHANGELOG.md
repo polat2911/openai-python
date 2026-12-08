@@ -6,6 +6,16 @@
 
 * **websockets:** Opt in to SDK errors on connect with `websocket_connection_options={"use_sdk_errors": True}` (default in v4) ([#4384](https://github.com/openai/openai-python/issues/4384)).
 
+## [3.66.1](https://github.com/openai/openai-python/compare/v3.66.0...v3.66.1) (2026-12-08)
+
+
+### Chores
+
+* **api:** clarify invite roles and image context compression ([#4390](https://github.com/openai/openai-python/issues/4390)) ([2441cae](https://github.com/openai/openai-python/commit/2441cae4ec82c44782dfb392c57818489028784a))
+* **api:** fix the Ruby ChatKit thread deletion example ([#4388](https://github.com/openai/openai-python/issues/4388)) ([f808e42](https://github.com/openai/openai-python/commit/f808e42350113d7b83caec95d66f34b0c104656e))
+* **api:** mask the signing secret in the external storage example ([#4385](https://github.com/openai/openai-python/issues/4385)) ([6062082](https://github.com/openai/openai-python/commit/606208213935df7e5c6cea1f23547fc78d42bb9f))
+* **api:** use native constants for fixed schema values ([#4389](https://github.com/openai/openai-python/issues/4389)) ([687d4ed](https://github.com/openai/openai-python/commit/687d4edfbe0b5a433a562b3ab9e5a1a77e7509c2))
+
 ## [3.66.0](https://github.com/openai/openai-python/compare/v3.65.0...v3.66.0) (2026-12-07)
 
 
